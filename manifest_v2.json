@@ -1,0 +1,75 @@
+{
+  "item": {
+    "id": "cc.bot.devilroulette",
+    "restype": "quick_app",
+    "name": "恶魔轮盘",
+    "description": "《恶魔轮盘》｜三轮全胜，方可脱身\n\n昏暗的房间里，兔头恶魔坐在桌对面。它会告诉你弹仓里有几发实弹、几发空包，却不会告诉你哪一发先来。每轮只有 4 点生命。空包给你再行动一次的机会，实弹则让目标失去 1 点生命。\n\n第二轮起，你可以用放大镜查看下一发、用手铐跳过对方的回合，或用逆转阀改变下一次射击的目标。第三轮进入锁血，失去的生命无法恢复。想离开这张桌子，你得赢下全部三轮。\n\n支持小米手环 9 Pro 和小米手环 11。默认开启防误触，射击前需确认，可退出到主页后继续对局。\n\n卡密地址：bot.kealnb.cc",
+    "preview": [
+      "media/1000128130.jpg",
+      "media/1000128129.png",
+      "media/1000128128.jpg"
+    ],
+    "icon": "media/1000128127.png",
+    "cover": "media/1000128125.jpg",
+    "author": [
+      {
+        "name": "bot6",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmrw5xring": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmrw6": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/恶魔轮盘-方屏款.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
